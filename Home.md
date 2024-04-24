@@ -47,4 +47,4 @@ Desenvolver e implementar uma calculadora científica
 #### ⚠️EXCLUDENTE!!!
 * PROIBIDO O USO DE FUNÇÕES MATEMÁTICAS PRONTAS (Exemplo: Math.sqrt(4) // 2)
 
-Utilize o menu à direita para navegar entre os arquivos -->
+# Utilize o menu à direita para navegar entre os arquivos -->
