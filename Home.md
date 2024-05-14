@@ -1,15 +1,15 @@
 # Bem vindo à documentação do projeto API-1-Semestre!
 
 ## 👥 Equipe
-* Augusto (PO) - 4 h/semana
-* Bryan (Dev) - 12 h/semana
+* [Augusto](https://github.com/augustopiatto) (PO) - 4 h/semana
+* [Bryan](https://github.com/BryanARMatheus) (Dev) - 12 h/semana
 * Cainã (Dev) - 1 h/semana
 * Daniel (Dev) - 4 h/semana
 * [Davi](https://github.com/DaviSFS21) (Dev) - 8 h/semana
-* Enzo (Dev) - 8 h/semana
-* Gloria (Dev) - 2 h/semana
-* João (Dev) - 4 h/semana
-* Lucas (SM) - 2 h/semana
+* [Enzo](https://github.com/EnzoLFranco) (Dev) - 8 h/semana
+* [Gloria](https://github.com/GloBrito) (Dev) - 2 h/semana
+* [João](https://github.com/joaopaulista) (Dev) - 4 h/semana
+* [Lucas](https://github.com/JayWeinberg123) (SM) - 2 h/semana
 * Tiago (Dev) - 4 h/semana
 
 ### 📑 Rituais
