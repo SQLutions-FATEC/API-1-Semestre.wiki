@@ -5,7 +5,7 @@
 * Bryan (Dev) - 12 h/semana
 * Cainã (Dev) - 1 h/semana
 * Daniel (Dev) - 4 h/semana
-* Davi (Dev) - 8 h/semana
+* [Davi](https://github.com/DaviSFS21) (Dev) - 8 h/semana
 * Enzo (Dev) - 8 h/semana
 * Gloria (Dev) - 2 h/semana
 * João (Dev) - 4 h/semana
