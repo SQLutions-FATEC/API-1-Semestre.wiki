@@ -4,13 +4,13 @@
 * [Augusto](https://github.com/augustopiatto) (PO) - 4 h/semana
 * [Bryan](https://github.com/BryanARMatheus) (Dev) - 12 h/semana
 * Cainã (Dev) - 1 h/semana
-* Daniel (Dev) - 4 h/semana
+* [Daniel](https://github.com/danielflorianodelima) (Dev) - 4 h/semana
 * [Davi](https://github.com/DaviSFS21) (Dev) - 8 h/semana
 * [Enzo](https://github.com/EnzoLFranco) (Dev) - 8 h/semana
 * [Gloria](https://github.com/GloBrito) (Dev) - 2 h/semana
 * [João](https://github.com/joaopaulista) (Dev) - 4 h/semana
 * [Lucas](https://github.com/JayWeinberg123) (SM) - 2 h/semana
-* Tiago (Dev) - 4 h/semana
+* [Tiago](https://github.com/TiagoTReis) (Dev) - 4 h/semana
 
 ### 📑 Rituais
 Reunião semanal - quinta-feiras (19h - 19h30)
