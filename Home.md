@@ -44,7 +44,7 @@ Desenvolver e implementar uma calculadora científica
 * Versionamento com ferramenta `Git`
 * Documentação (Tech e não tech)
 
-#### ⚠️EXCLUDENTE!!!
+#### ⚠️ EXCLUDENTE!!!
 * PROIBIDO O USO DE FUNÇÕES MATEMÁTICAS PRONTAS (Exemplo: Math.sqrt(4) // 2)
 
 # Utilize o menu à direita para navegar entre os arquivos -->
