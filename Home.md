@@ -1,6 +1,10 @@
 # Bem vindo à documentação do projeto API-1-Semestre!
 
 ## 👥 Equipe
+| Augusto | Bryan| Cainã |
+| Daniel | Davi | Enzo |
+| Gloria | João | Lucas | Tiago |
+
 * [Augusto](https://github.com/augustopiatto) (PO) - 4 h/semana
 * [Bryan](https://github.com/BryanARMatheus) (Dev) - 12 h/semana
 * Cainã (Dev) - 1 h/semana
