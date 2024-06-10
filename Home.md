@@ -3,9 +3,10 @@
 ## 👥 Equipe
 | Augusto | Bryan | Cainã |
 |---------|-------|-------|
-| Daniel  | Davi  | Enzo  |
+| Daniel | Davi | Enzo |
 |---------|-------|-------|
-| Gloria  | João  | Lucas | Tiago |
+| Gloria | João | Lucas |
+| Tiago |-------|-------|
 
 * [Augusto](https://github.com/augustopiatto) (PO) - 4 h/semana
 * [Bryan](https://github.com/BryanARMatheus) (Dev) - 12 h/semana
