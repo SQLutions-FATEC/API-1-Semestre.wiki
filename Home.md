@@ -1,14 +1,16 @@
 # Bem vindo à documentação do projeto API-1-Semestre!
 
 ## 👥 Equipe
+| Nome | Nome | Nome |
+|------|------|------|
 | Foto | Foto | Foto |
-| Augusto | Bryan | Cainã |
-| Foto | 
-![WhatsApp Image 2024-06-10 at 15 29 39](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/f6860b47-f811-4fe3-bc7e-3ac1df7e7368)
- | Foto |
-| Daniel | Davi | Enzo |
-| Gloria | João | Lucas |
-| Tiago |-------|-------|
+| **Augusto** | **Bryan** | **Cainã** |
+| ![Daniel-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/22033649-ae7e-4bbb-8372-bf1e24956cd0) | ![Davi-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/95c117e4-067e-4bd3-9750-0d594a7c49ea) | Foto |
+| **Daniel** | **Davi** | **Enzo** |
+| ![Gloria-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/5fd4d0b1-ecea-46b8-a7b5-b95598f5eb48) | Foto | ![Lucas-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/2b943582-fec3-4138-9092-ab89e29306ba) |
+| **Gloria** | **João** | **Lucas** |
+| ![Tiago-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/8d723d1e-b82a-4b1c-9861-28daef885b3e) |
+| **Tiago** |
 
 * [Augusto](https://github.com/augustopiatto) (PO) - 4 h/semana
 * [Bryan](https://github.com/BryanARMatheus) (Dev) - 12 h/semana
