@@ -1,10 +1,12 @@
 # Bem vindo à documentação do projeto API-1-Semestre!
 
 ## 👥 Equipe
+| Foto | Foto | Foto |
 | Augusto | Bryan | Cainã |
-|---------|-------|-------|
+| Foto | 
+![WhatsApp Image 2024-06-10 at 15 29 39](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/f6860b47-f811-4fe3-bc7e-3ac1df7e7368)
+ | Foto |
 | Daniel | Davi | Enzo |
-|---------|-------|-------|
 | Gloria | João | Lucas |
 | Tiago |-------|-------|
 
