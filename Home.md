@@ -1,7 +1,7 @@
 # Bem vindo à documentação do projeto API-1-Semestre!
 
 ## 👥 Equipe
-| Nome | Nome | Nome |
+|  |  |  |
 |------|------|------|
 | ![Augusto-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/111e778c-e57f-405c-b829-d0ef079e4321) | ![Bryan - 200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/ff5d980d-7145-4cb1-9618-8acca3a9d395) | ![Caina-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/f30fecd0-c7da-4973-b986-bf1021123f25) |
 | **[Augusto](https://github.com/augustopiatto) - PO** | **[Bryan](https://github.com/BryanARMatheus) - Dev** | **Cainã - Dev** |
