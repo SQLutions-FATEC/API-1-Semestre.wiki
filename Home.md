@@ -3,9 +3,9 @@
 ## 👥 Equipe
 | Nome | Nome | Nome |
 |------|------|------|
-| ![Augusto-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/111e778c-e57f-405c-b829-d0ef079e4321) | Foto | Foto |
+| ![Augusto-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/111e778c-e57f-405c-b829-d0ef079e4321) | ![Bryan - 200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/ff5d980d-7145-4cb1-9618-8acca3a9d395) | Foto |
 | **[Augusto](https://github.com/augustopiatto) - PO** | **[Bryan](https://github.com/BryanARMatheus) - Dev** | **Cainã - Dev** |
-| ![Daniel-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/22033649-ae7e-4bbb-8372-bf1e24956cd0) | ![Davi-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/95820c19-c743-4d7f-9432-6959a353f74d) | Foto |
+| ![Daniel-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/22033649-ae7e-4bbb-8372-bf1e24956cd0) | ![Davi-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/95820c19-c743-4d7f-9432-6959a353f74d) | ![Enzo - 200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/c498c6f5-aceb-4bc6-814a-5769b95441a9) |
 | **[Daniel](https://github.com/danielflorianodelima) - Dev** | **[Davi](https://github.com/DaviSFS21) - Dev** | **[Enzo](https://github.com/EnzoLFranco) - Dev** |
 | ![Gloria-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/5fd4d0b1-ecea-46b8-a7b5-b95598f5eb48) | Foto | ![Lucas-200](https://github.com/SQLutions-FATEC/API-1-Semestre/assets/77405968/2b943582-fec3-4138-9092-ab89e29306ba) |
 | **[Gloria](https://github.com/GloBrito) - Dev** | **[João](https://github.com/joaopaulista) - Dev** | **[Lucas](https://github.com/JayWeinberg123) - SM** |
